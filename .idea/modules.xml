@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/SOLIDPrinciplesPractice.iml" filepath="$PROJECT_DIR$/SOLIDPrinciplesPractice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/latihan2_ocp/latihan2_ocp.iml" filepath="$PROJECT_DIR$/latihan2_ocp/latihan2_ocp.iml" />
+      <module fileurl="file://$PROJECT_DIR$/latihan3_lsp/latihan3_lsp.iml" filepath="$PROJECT_DIR$/latihan3_lsp/latihan3_lsp.iml" />
+    </modules>
+  </component>
+</project>
